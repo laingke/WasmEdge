@@ -1,1 +1,1 @@
-FROM wasmedge/wasmedge:latest@sha256:7f010e4e74c83a416485abfa2ec571ab6d8075c92b9737520c0ea435f9b3089d
+FROM wasmedge/wasmedge:latest@sha256:c911c37d516cd829a8c85496b34858e5c85b484123f221f6103da84c9132af57
